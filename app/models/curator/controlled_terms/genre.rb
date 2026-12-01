@@ -5,6 +5,7 @@ module Curator
     include ControlledTerms::AuthorityDelegation
     include ControlledTerms::Canonicable
     include ControlledTerms::ReindexDescriptable
+    include ControlledTerms::IdFromAuthAuthorityPresenceValidatable
     include ControlledTerms::IdFromAuthUniqueValidatable
     include ControlledTerms::IdFromAuthFindable
     include Mappings::MappedTerms
