@@ -33,7 +33,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'aasm', '~> 5.5' # Acts as a state machine. Useful for tracking states of objects and triggering call backs between state trasnistion
   spec.add_dependency 'activerecord-postgres_enum', '~> 2.1' # For using defined postgres enum types
   spec.add_dependency 'acts_as_list', '~> 1.2'
-  spec.add_dependency 'addressable', '~> 2.9'
+  spec.add_dependency 'addressable', '~> 2.10'
   spec.add_dependency 'after_commit_everywhere', '~> 1.6' # Required for using aasm with active record
   spec.add_dependency 'alba', '3.10'
   spec.add_dependency 'attr_json', '~> 2.6'
