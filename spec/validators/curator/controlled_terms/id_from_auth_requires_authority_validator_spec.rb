@@ -34,7 +34,7 @@ RSpec.describe Curator::ControlledTerms::IdFromAuthRequiresAuthorityValidator, t
       end
 
       it 'is expected to contain errors' do
-        expect(record.errors).to have_key(:id_from_auth)
+        expect(record.errors).to have_key(:authority_id)
         expect(record.errors.full_messages).to include(expected_error_message)
       end
     end

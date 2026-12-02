@@ -26,7 +26,7 @@ RSpec.describe Curator::ControlledTerms::IdFromAuthUniquenessValidator, type: :v
     context 'when no authority' do
       subject! { validator_instance.validate(record) }
 
-      let!(:record) { create(:curator_controlled_terms_subject, authority: nil, term_data: { id_from_auth: 'testetstetst', label: 'Bar' }) }
+      let!(:record) { build(:curator_controlled_terms_subject, authority: nil, term_data: { id_from_auth: 'testetstetst', label: 'Bar' }) }
 
       it { is_expected.to be(nil) }
     end

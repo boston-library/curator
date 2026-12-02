@@ -26,6 +26,18 @@ RSpec.describe Curator::ControlledTerms::ResourceType, type: :model do
     # rubocop:enable RSpec/LetSetup
   end
 
+  it_behaves_like 'id_from_auth_authority_presence_validatable' do
+    # rubocop:disable RSpec/LetSetup
+    let!(:authority) { find_authority_by_code('resourceTypes') }
+    let!(:id_from_auth) { 'foo' }
+    let!(:term_data) { { id_from_auth: id_from_auth, label: 'Foo' } }
+
+    before(:each) { VCR.insert_cassette('services/controlled_terms/id_from_auth_authority_presence_validatable_resource_type', allow_playback_repeats: true) }
+
+    after(:each) { VCR.eject_cassette }
+    # rubocop:enable RSpec/LetSetup
+  end
+
   it_behaves_like 'id_from_auth_uniqueness_validatable' do
     # rubocop:disable RSpec/LetSetup
     let!(:authority) { find_authority_by_code('resourceTypes') }
