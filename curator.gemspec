@@ -45,9 +45,9 @@ Gem::Specification.new do |spec|
   # UPDATE htmlentities had a release as of late 2025 but not sure how much time the owner is going to dedicate to this
   spec.add_dependency 'htmlentities', '~> 4.4'
   spec.add_dependency 'http', '~> 6'
-  spec.add_dependency 'http_connection_pool', '~> 0.1'
+  spec.add_dependency 'http_connection_pool', '~> 0.2'
   spec.add_dependency 'mime-types', '~> 3.7'
-  spec.add_dependency 'nokogiri', '>= 1.19.3'
+  spec.add_dependency 'nokogiri', '>= 1.19.5'
   spec.add_dependency 'oj', '~> 3.17'
   spec.add_dependency 'ox', ' ~> 2.14'
   spec.add_dependency 'paper_trail', '~> 15.2.0'
