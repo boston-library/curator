@@ -4,6 +4,9 @@ module Curator
   module ControlledTerms
     module Canonicable
       extend ActiveSupport::Concern
+
+      SKOS_PREFLABEL = 'http://www.w3.org/2004/02/skos/core#prefLabel'
+
       included do
         before_validation :set_canonical_label, if: :should_set_canonical_label?, on: :create
 
@@ -23,22 +26,20 @@ module Curator
           return if !can_query_bpldc?
 
           case authority_code
-          when 'aat'
-            "show/getty/aat/#{id_from_auth}"
+          when 'aat', 'ulan'
+            "show/getty/#{authority_code}/#{id_from_auth}"
           when 'lcgft'
-            "show/linked_data/loc/genre/#{id_from_auth}"
+            "show/loc/genreForms/#{id_from_auth}"
           when 'lcsh'
-            "show/linked_data/loc/subjects/#{id_from_auth}"
+            "show/loc/subjects/#{id_from_auth}"
           when 'lctgm', 'gmgpc'
             'search/loc/graphicMaterials'
           when 'naf'
-            "show/linked_data/loc/names/#{id_from_auth}"
+            "show/loc/names/#{id_from_auth}"
           when 'tgn'
             "tgn/#{id_from_auth}"
           when 'geonames'
             "geonames/#{id_from_auth}"
-          when 'ulan'
-            "show/getty/ulan/#{id_from_auth}"
           end
         end
 
@@ -72,18 +73,7 @@ module Curator
             lambda do |json_body|
               return if json_body.blank?
 
-              results = json_body.dig('results', 'bindings')
-              return if results.blank? || !results.is_a?(Array)
-
-              label_results = nil
-              %w(en-us en).each do |lang|
-                next if label_results.present?
-
-                label_results = results.select { |r| r.dig('Predicate', 'value') == 'http://www.w3.org/2000/01/rdf-schema#label' && r.dig('Object', 'xml:lang') == lang }
-              end
-              return if label_results.blank?
-
-              label_results.first&.dig('Object', 'value')
+              json_body.fetch('_label', nil)
             end
           when 'tgn', 'geonames'
             lambda do |json_body|
@@ -91,6 +81,21 @@ module Curator
 
               hier_geo_values = json_body.fetch('hier_geo', {}).values
               json_body.dig('non_hier_geo', 'value') || (authority_code == 'tgn' ? hier_geo_values.first : hier_geo_values.last)
+            end
+          when 'naf', 'lcsh', 'lcgft'
+            lambda do |json_body|
+              return if json_body.blank?
+
+              el_key = bpldc_query_path.split('/')[-2..].join('/')
+              el = json_body.find { |r| r['@id'].include?(el_key) }
+
+              return if el.blank?
+
+              preflabel_array = el[SKOS_PREFLABEL]
+              return if preflabel_array.blank?
+
+              label = preflabel_array.find { |t| t['@language']&.include?('en') } || preflabel_array.first
+              label&.fetch('@value', nil)
             end
           else
             lambda do |json_body|

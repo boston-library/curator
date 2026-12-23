@@ -99,4 +99,77 @@ http_interactions:
         97003077"],"http://www.w3.org/2004/02/skos/core#prefLabel":["Reed, Byron,
         1829-1891"],"http://www.w3.org/2004/02/skos/core#exactMatch":["http://viaf.org/viaf/sourceID/LC%7Cn++97003077#skos:Concept"],"http://www.w3.org/2004/02/skos/core#closeMatch":["http://www.wikidata.org/entity/Q5004456","http://id.worldcat.org/fast/385888"],"http://www.w3.org/2004/02/skos/core#inScheme":["http://id.loc.gov/authorities/names"]}}'
   recorded_at: Thu, 11 Aug 2022 18:08:11 GMT
-recorded_with: VCR 6.1.0
+- request:
+    method: get
+    uri: http://127.0.0.1:3001/qa/show/loc/names/n97003077
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      Connection:
+      - Keep-Alive
+      Host:
+      - 127.0.0.1:3001
+      User-Agent:
+      - http.rb/6.0.4
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Xss-Protection:
+      - '0'
+      X-Content-Type-Options:
+      - nosniff
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Access-Control-Allow-Origin:
+      - "*"
+      Content-Type:
+      - application/json; charset=utf-8
+      Vary:
+      - Accept, X-Requested-With
+      Etag:
+      - W/"1e3cfb54557b93eb84ae75b0d851046d"
+      Cache-Control:
+      - max-age=0, private, must-revalidate
+      X-Request-Id:
+      - 82e4b290-c842-404c-9e42-1c71f09244e1
+      X-Runtime:
+      - '0.244516'
+      Server-Timing:
+      - sql.active_record;dur=4.03, start_processing.action_controller;dur=0.02, process_action.action_controller;dur=177.94
+      Content-Length:
+      - '7986'
+    body:
+      encoding: UTF-8
+      string: '[{"@id":"http://id.loc.gov/rwo/agents/n97003077","@type":["http://www.loc.gov/mads/rdf/v1#RWO","http://id.loc.gov/ontologies/bibframe/Person","http://xmlns.com/foaf/0.1/Person"],"http://www.w3.org/2000/01/rdf-schema#label":[{"@value":"Reed,
+        Byron, 1829-1891"}],"http://www.loc.gov/mads/rdf/v1#isIdentifiedByAuthority":[{"@id":"http://id.loc.gov/authorities/names/n97003077"}]},{"@id":"https://d-nb.info/gnd/11939894X","@type":["http://www.loc.gov/mads/rdf/v1#PersonalName"],"http://www.w3.org/2000/01/rdf-schema#label":[{"@value":"Reed,
+        Byron"}],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@value":"Reed,
+        Byron"}]},{"@id":"_:b11httpc0liddOtlocdOtgovauthoritiesnamesn97003077","@type":["http://www.loc.gov/mads/rdf/v1#DateNameElement"],"http://www.loc.gov/mads/rdf/v1#elementValue":[{"@value":"1829-1891"}]},{"@id":"_:b27httpc0liddOtlocdOtgovauthoritiesnamesn97003077","@type":["http://www.loc.gov/mads/rdf/v1#Source"],"http://www.loc.gov/mads/rdf/v1#citationStatus":[{"@value":"found"}],"http://www.loc.gov/mads/rdf/v1#citationSource":[{"@value":"The
+        Byron Reed collection of important ... 1996:"}],"http://www.loc.gov/mads/rdf/v1#citationNote":[{"@value":"p.
+        14, etc. (Byron Reed, b. Mar. 12, 1829 in Darien, Genesee Co., NY; d. June
+        6, 1891)"}]},{"@id":"_:b59httpc0liddOtlocdOtgovauthoritiesnamesn97003077","@type":["http://id.loc.gov/ontologies/RecordInfo#RecordInfo"],"http://id.loc.gov/ontologies/RecordInfo#recordChangeDate":[{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"1997-01-10T00:00:00"}],"http://id.loc.gov/ontologies/RecordInfo#recordStatus":[{"@type":"http://www.w3.org/2001/XMLSchema#string","@value":"new"}],"http://id.loc.gov/ontologies/RecordInfo#recordContentSource":[{"@id":"http://id.loc.gov/vocabulary/organizations/dlc"}],"http://id.loc.gov/ontologies/RecordInfo#languageOfCataloging":[{"@id":"http://id.loc.gov/vocabulary/iso639-2/eng"}]},{"@id":"_:b8httpc0liddOtlocdOtgovauthoritiesnamesn97003077","@type":["http://www.loc.gov/mads/rdf/v1#FullNameElement"],"http://www.loc.gov/mads/rdf/v1#elementValue":[{"@value":"Reed,
+        Byron,"}]},{"@id":"http://id.loc.gov/authorities/names/n97003077","@type":["http://www.loc.gov/mads/rdf/v1#PersonalName","http://www.loc.gov/mads/rdf/v1#Authority","http://www.w3.org/2004/02/skos/core#Concept"],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@value":"Reed,
+        Byron, 1829-1891"}],"http://www.loc.gov/mads/rdf/v1#elementList":[{"@list":[{"@id":"_:b8httpc0liddOtlocdOtgovauthoritiesnamesn97003077"},{"@id":"_:b11httpc0liddOtlocdOtgovauthoritiesnamesn97003077"}]}],"http://id.loc.gov/ontologies/bflc/marcKey":[{"@value":"10010$aReed,
+        Byron,$d1829-1891"}],"http://www.loc.gov/mads/rdf/v1#identifiesRWO":[{"@id":"http://id.loc.gov/rwo/agents/n97003077"},{"@id":"http://viaf.org/viaf/42647442"},{"@id":"https://d-nb.info/gnd/11939894X"},{"@id":"https://isni.org/isni/0000000035804325"}],"http://www.loc.gov/mads/rdf/v1#hasSource":[{"@id":"_:b27httpc0liddOtlocdOtgovauthoritiesnamesn97003077"}],"http://id.loc.gov/vocabulary/identifiers/lccn":[{"@value":"n
+        97003077"}],"http://www.loc.gov/mads/rdf/v1#isMemberOfMADSCollection":[{"@id":"http://id.loc.gov/authorities/names/collection_NamesAuthorizedHeadings"},{"@id":"http://id.loc.gov/authorities/names/collection_LCNAF"}],"http://www.loc.gov/mads/rdf/v1#isMemberOfMADSScheme":[{"@id":"http://id.loc.gov/authorities/names"}],"http://www.loc.gov/mads/rdf/v1#hasExactExternalAuthority":[{"@id":"http://viaf.org/en/viaf/LC%7Cn%20%2097003077"}],"http://www.loc.gov/mads/rdf/v1#hasCloseExternalAuthority":[{"@id":"http://id.worldcat.org/fast/385888"},{"@id":"http://www.wikidata.org/entity/Q5004456"}],"http://www.loc.gov/mads/rdf/v1#adminMetadata":[{"@id":"_:b59httpc0liddOtlocdOtgovauthoritiesnamesn97003077"},{"@id":"_:b89httpc0liddOtlocdOtgovauthoritiesnamesn97003077"}],"http://www.w3.org/2004/02/skos/core#prefLabel":[{"@value":"Reed,
+        Byron, 1829-1891"}],"http://www.w3.org/2004/02/skos/core#exactMatch":[{"@id":"http://viaf.org/en/viaf/LC%7Cn%20%2097003077"}],"http://www.w3.org/2004/02/skos/core#closeMatch":[{"@id":"http://id.worldcat.org/fast/385888"},{"@id":"http://www.wikidata.org/entity/Q5004456"}],"http://www.w3.org/2004/02/skos/core#inScheme":[{"@id":"http://id.loc.gov/authorities/names"}],"http://www.w3.org/2004/02/skos/core#changeNote":[{"@id":"_:b134httpc0liddOtlocdOtgovauthoritiesnamesn97003077"},{"@id":"_:b143httpc0liddOtlocdOtgovauthoritiesnamesn97003077"}]},{"@id":"http://id.worldcat.org/fast/385888","@type":["http://www.loc.gov/mads/rdf/v1#PersonalName","http://www.w3.org/2004/02/skos/core#Concept"],"http://id.loc.gov/ontologies/bflc/marcKey":[{"@value":"1001
+        $aReed, Byron,$d1829-1891"}],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@value":"Reed,
+        Byron, 1829-1891"}],"http://www.w3.org/2004/02/skos/core#prefLabel":[{"@value":"Reed,
+        Byron, 1829-1891"}]},{"@id":"http://id.loc.gov/vocabulary/organizations/dlc","@type":["http://www.loc.gov/mads/rdf/v1#CorporateName","http://www.loc.gov/mads/rdf/v1#Authority"],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@value":"United
+        States, Library of Congress"}],"http://www.loc.gov/mads/rdf/v1#code":[{"@type":"http://id.loc.gov/datatypes/orgs/code","@value":"DLC"},{"@type":"http://id.loc.gov/datatypes/orgs/normalized","@value":"dlc"},{"@type":"http://id.loc.gov/datatypes/orgs/iso15511","@value":"US-dlc"}]},{"@id":"_:b89httpc0liddOtlocdOtgovauthoritiesnamesn97003077","@type":["http://id.loc.gov/ontologies/RecordInfo#RecordInfo"],"http://id.loc.gov/ontologies/RecordInfo#recordChangeDate":[{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2025-08-04T23:45:00"}],"http://id.loc.gov/ontologies/RecordInfo#recordStatus":[{"@type":"http://www.w3.org/2001/XMLSchema#string","@value":"revised"}],"http://id.loc.gov/ontologies/RecordInfo#recordContentSource":[{"@id":"http://id.loc.gov/vocabulary/organizations/dlc"}],"http://id.loc.gov/ontologies/RecordInfo#languageOfCataloging":[{"@id":"http://id.loc.gov/vocabulary/iso639-2/eng"}]},{"@id":"_:b134httpc0liddOtlocdOtgovauthoritiesnamesn97003077","@type":["http://purl.org/vocab/changeset/schema#ChangeSet"],"http://purl.org/vocab/changeset/schema#subjectOfChange":[{"@id":"http://id.loc.gov/authorities/names/n97003077"}],"http://purl.org/vocab/changeset/schema#creatorName":[{"@value":"United
+        States, Library of CongressDLCdlcUS-dlc"}],"http://purl.org/vocab/changeset/schema#createdDate":[{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"1997-01-10T00:00:00"}],"http://purl.org/vocab/changeset/schema#changeReason":[{"@type":"http://www.w3.org/2001/XMLSchema#string","@value":"new"}]},{"@id":"_:b143httpc0liddOtlocdOtgovauthoritiesnamesn97003077","@type":["http://purl.org/vocab/changeset/schema#ChangeSet"],"http://purl.org/vocab/changeset/schema#subjectOfChange":[{"@id":"http://id.loc.gov/authorities/names/n97003077"}],"http://purl.org/vocab/changeset/schema#creatorName":[{"@value":"United
+        States, Library of CongressDLCdlcUS-dlc"}],"http://purl.org/vocab/changeset/schema#createdDate":[{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2025-08-04T23:45:00"}],"http://purl.org/vocab/changeset/schema#changeReason":[{"@type":"http://www.w3.org/2001/XMLSchema#string","@value":"revised"}]},{"@id":"http://www.wikidata.org/entity/Q5004456","@type":["http://www.loc.gov/mads/rdf/v1#Topic","http://www.w3.org/2004/02/skos/core#Concept"],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@value":"Byron
+        Reed"}],"http://www.w3.org/2004/02/skos/core#prefLabel":[{"@value":"Byron
+        Reed"}]},{"@id":"http://id.loc.gov/vocabulary/iso639-2/eng","@type":["http://www.loc.gov/mads/rdf/v1#Language","//www.loc.gov/mads/rdf/v1#Authority","http://id.loc.gov/vocabulary/iso639-2/iso639-2_Language","http://id.loc.gov/ontologies/bibframe/Language"],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@value":"English"},{"@value":"anglais"},{"@value":"Englisch"}],"http://www.loc.gov/mads/rdf/v1#code":[{"@type":"http://www.w3.org/2001/XMLSchema#string","@value":"eng"}]}]'
+  recorded_at: Wed, 23 Dec 2026 16:38:46 GMT
+recorded_with: VCR 6.4.1

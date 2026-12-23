@@ -100,4 +100,83 @@ http_interactions:
         Maria, 2017"],"http://www.w3.org/2004/02/skos/core#broader":["http://id.loc.gov/authorities/subjects/sh85063195"],"http://www.w3.org/2004/02/skos/core#closeMatch":["http://www.wikidata.org/entity/Q40178187","http://id.worldcat.org/fast/2002745"],"http://www.w3.org/2004/02/skos/core#inScheme":["http://id.loc.gov/authorities/subjects"],"http://www.w3.org/2004/02/skos/core#altLabel":["Maria,
         Hurricane, 2017"]}}'
   recorded_at: Thu, 11 Aug 2022 18:01:20 GMT
-recorded_with: VCR 6.1.0
+- request:
+    method: get
+    uri: http://127.0.0.1:3001/qa/show/loc/subjects/sh2018001243
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      Connection:
+      - Keep-Alive
+      Host:
+      - 127.0.0.1:3001
+      User-Agent:
+      - http.rb/6.0.4
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Xss-Protection:
+      - '0'
+      X-Content-Type-Options:
+      - nosniff
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Access-Control-Allow-Origin:
+      - "*"
+      Content-Type:
+      - application/json; charset=utf-8
+      Vary:
+      - Accept, X-Requested-With
+      Etag:
+      - W/"5996a02cbc32f9ef8767eebfbeeedf52"
+      Cache-Control:
+      - max-age=0, private, must-revalidate
+      X-Request-Id:
+      - e970bc59-488b-4930-af5c-4a0ade0d1646
+      X-Runtime:
+      - '0.179857'
+      Server-Timing:
+      - sql.active_record;dur=5.06, start_processing.action_controller;dur=0.02, process_action.action_controller;dur=121.12
+      Content-Length:
+      - '9968'
+    body:
+      encoding: UTF-8
+      string: '[{"@id":"_:b13httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243","@type":["http://www.loc.gov/mads/rdf/v1#Topic","http://www.loc.gov/mads/rdf/v1#Variant"],"http://www.loc.gov/mads/rdf/v1#variantLabel":[{"@language":"en","@value":"Maria,
+        Hurricane, 2017"}],"http://www.loc.gov/mads/rdf/v1#elementList":[{"@list":[{"@id":"_:b19httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243"}]}]},{"@id":"_:b22httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243","@type":["http://www.loc.gov/mads/rdf/v1#Source"],"http://www.loc.gov/mads/rdf/v1#citationStatus":[{"@value":"found"}],"http://www.loc.gov/mads/rdf/v1#citationSource":[{"@value":"Work
+        cat: Puerto Rico is dying, 2017:"}],"http://www.loc.gov/mads/rdf/v1#citationNote":[{"@language":"en","@value":"page
+        10 (Hurricane Maria)"}]},{"@id":"_:b155httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243","@type":["http://purl.org/vocab/changeset/schema#ChangeSet"],"http://purl.org/vocab/changeset/schema#subjectOfChange":[{"@id":"http://id.loc.gov/authorities/subjects/sh2018001243"}],"http://purl.org/vocab/changeset/schema#creatorName":[{"@value":"United
+        States, Library of CongressDLCdlcUS-dlc"}],"http://purl.org/vocab/changeset/schema#createdDate":[{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2018-08-03T13:39:28"}],"http://purl.org/vocab/changeset/schema#changeReason":[{"@type":"http://www.w3.org/2001/XMLSchema#string","@value":"revised"}]},{"@id":"_:b146httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243","@type":["http://purl.org/vocab/changeset/schema#ChangeSet"],"http://purl.org/vocab/changeset/schema#subjectOfChange":[{"@id":"http://id.loc.gov/authorities/subjects/sh2018001243"}],"http://purl.org/vocab/changeset/schema#creatorName":[{"@value":"University
+        of North CarolinaNcUncuUS-ncu"}],"http://purl.org/vocab/changeset/schema#createdDate":[{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2018-05-16T00:00:00"}],"http://purl.org/vocab/changeset/schema#changeReason":[{"@type":"http://www.w3.org/2001/XMLSchema#string","@value":"new"}]},{"@id":"_:b90httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243","@type":["http://id.loc.gov/ontologies/RecordInfo#RecordInfo"],"http://id.loc.gov/ontologies/RecordInfo#recordChangeDate":[{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2018-08-03T13:39:28"}],"http://id.loc.gov/ontologies/RecordInfo#recordStatus":[{"@type":"http://www.w3.org/2001/XMLSchema#string","@value":"revised"}],"http://id.loc.gov/ontologies/RecordInfo#recordContentSource":[{"@id":"http://id.loc.gov/vocabulary/organizations/dlc"}],"http://id.loc.gov/ontologies/RecordInfo#languageOfCataloging":[{"@id":"http://id.loc.gov/vocabulary/iso639-2/eng"}]},{"@id":"_:b30httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243","@type":["http://www.loc.gov/mads/rdf/v1#Source"],"http://www.loc.gov/mads/rdf/v1#citationStatus":[{"@value":"found"}],"http://www.loc.gov/mads/rdf/v1#citationSource":[{"@value":"National
+        Hurricane Center website, May 16, 2018"}],"http://www.loc.gov/mads/rdf/v1#citationNote":[{"@language":"en","@value":"(Hurricane
+        Maria; 16-30 September 2017; a very severe Cape Verde Hurricane; ravaged the
+        island of Dominica at category 5 (on the Saffir-Simpson Hurricane Wind Scale)
+        intensity; later devastated Puerto Rico as a high-end category 4 hurricane;
+        also inflicted serious damage on some of the other islands of the northeastern
+        Caribbean Sea.)"}]},{"@id":"http://id.loc.gov/authorities/subjects/sh2018001243","@type":["http://www.loc.gov/mads/rdf/v1#Topic","http://www.loc.gov/mads/rdf/v1#Authority","http://www.w3.org/2004/02/skos/core#Concept"],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@language":"en","@value":"Hurricane
+        Maria, 2017"}],"http://www.loc.gov/mads/rdf/v1#elementList":[{"@list":[{"@id":"_:b8httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243"}]}],"http://id.loc.gov/ontologies/bflc/marcKey":[{"@value":"150  $aHurricane
+        Maria, 2017"}],"http://www.loc.gov/mads/rdf/v1#hasVariant":[{"@id":"_:b13httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243"}],"http://www.loc.gov/mads/rdf/v1#hasSource":[{"@id":"_:b22httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243"},{"@id":"_:b30httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243"}],"http://id.loc.gov/vocabulary/identifiers/lccn":[{"@value":"sh2018001243"}],"http://www.loc.gov/mads/rdf/v1#isMemberOfMADSCollection":[{"@id":"http://id.loc.gov/authorities/subjects/collection_LCSHAuthorizedHeadings"},{"@id":"http://id.loc.gov/authorities/subjects/collection_LCSH_General"}],"http://www.loc.gov/mads/rdf/v1#isMemberOfMADSScheme":[{"@id":"http://id.loc.gov/authorities/subjects"}],"http://www.loc.gov/mads/rdf/v1#hasBroaderAuthority":[{"@id":"http://id.loc.gov/authorities/subjects/sh85063195"}],"http://www.w3.org/2002/07/owl#sameAs":[{"@id":"info:lc/authorities/sh2018001243"},{"@id":"http://id.loc.gov/authorities/sh2018001243#concept"}],"http://www.loc.gov/mads/rdf/v1#hasCloseExternalAuthority":[{"@id":"http://id.worldcat.org/fast/2002745"},{"@id":"http://www.wikidata.org/entity/Q40178187"}],"http://www.loc.gov/mads/rdf/v1#adminMetadata":[{"@id":"_:b60httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243"},{"@id":"_:b90httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243"}],"http://www.w3.org/2004/02/skos/core#prefLabel":[{"@language":"en","@value":"Hurricane
+        Maria, 2017"}],"http://www.w3.org/2008/05/skos-xl#altLabel":[{"@id":"_:b123httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243"}],"http://www.w3.org/2004/02/skos/core#broader":[{"@id":"http://id.loc.gov/authorities/subjects/sh85063195"}],"http://www.w3.org/2004/02/skos/core#closeMatch":[{"@id":"http://id.worldcat.org/fast/2002745"},{"@id":"http://www.wikidata.org/entity/Q40178187"}],"http://www.w3.org/2004/02/skos/core#inScheme":[{"@id":"http://id.loc.gov/authorities/subjects"}],"http://www.w3.org/2004/02/skos/core#altLabel":[{"@language":"en","@value":"Maria,
+        Hurricane, 2017"}],"http://www.w3.org/2004/02/skos/core#changeNote":[{"@id":"_:b146httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243"},{"@id":"_:b155httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243"}]},{"@id":"_:b8httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243","@type":["http://www.loc.gov/mads/rdf/v1#TopicElement"],"http://www.loc.gov/mads/rdf/v1#elementValue":[{"@language":"en","@value":"Hurricane
+        Maria, 2017"}]},{"@id":"http://id.loc.gov/vocabulary/organizations/ncu","@type":["http://www.loc.gov/mads/rdf/v1#CorporateName","http://www.loc.gov/mads/rdf/v1#Authority"],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@value":"University
+        of North Carolina"}],"http://www.loc.gov/mads/rdf/v1#code":[{"@type":"http://id.loc.gov/datatypes/orgs/code","@value":"NcU"},{"@type":"http://id.loc.gov/datatypes/orgs/normalized","@value":"ncu"},{"@type":"http://id.loc.gov/datatypes/orgs/iso15511","@value":"US-ncu"}]},{"@id":"_:b19httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243","@type":["http://www.loc.gov/mads/rdf/v1#TopicElement"],"http://www.loc.gov/mads/rdf/v1#elementValue":[{"@language":"en","@value":"Maria,
+        Hurricane, 2017"}]},{"@id":"_:b60httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243","@type":["http://id.loc.gov/ontologies/RecordInfo#RecordInfo"],"http://id.loc.gov/ontologies/RecordInfo#recordChangeDate":[{"@type":"http://www.w3.org/2001/XMLSchema#dateTime","@value":"2018-05-16T00:00:00"}],"http://id.loc.gov/ontologies/RecordInfo#recordStatus":[{"@type":"http://www.w3.org/2001/XMLSchema#string","@value":"new"}],"http://id.loc.gov/ontologies/RecordInfo#recordContentSource":[{"@id":"http://id.loc.gov/vocabulary/organizations/ncu"}],"http://id.loc.gov/ontologies/RecordInfo#languageOfCataloging":[{"@id":"http://id.loc.gov/vocabulary/iso639-2/eng"}]},{"@id":"http://id.loc.gov/vocabulary/organizations/dlc","@type":["http://www.loc.gov/mads/rdf/v1#CorporateName","http://www.loc.gov/mads/rdf/v1#Authority"],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@value":"United
+        States, Library of Congress"}],"http://www.loc.gov/mads/rdf/v1#code":[{"@type":"http://id.loc.gov/datatypes/orgs/code","@value":"DLC"},{"@type":"http://id.loc.gov/datatypes/orgs/normalized","@value":"dlc"},{"@type":"http://id.loc.gov/datatypes/orgs/iso15511","@value":"US-dlc"}]},{"@id":"http://id.loc.gov/authorities/subjects/sh85063195","@type":["http://www.loc.gov/mads/rdf/v1#Topic","http://www.loc.gov/mads/rdf/v1#Authority","http://www.w3.org/2004/02/skos/core#Concept"],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@language":"en","@value":"Hurricanes"}],"http://www.w3.org/2004/02/skos/core#prefLabel":[{"@language":"en","@value":"Hurricanes"}]},{"@id":"_:b123httpc0liddOtlocdOtgovauthoritiessubjectssh2018001243","@type":["http://www.w3.org/2008/05/skos-xl#Label"],"http://www.w3.org/2008/05/skos-xl#literalForm":[{"@language":"en","@value":"Maria,
+        Hurricane, 2017"}]},{"@id":"http://www.wikidata.org/entity/Q40178187","@type":["http://www.loc.gov/mads/rdf/v1#Topic","http://www.w3.org/2004/02/skos/core#Concept"],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@value":"Hurricane
+        Maria"}],"http://www.w3.org/2004/02/skos/core#prefLabel":[{"@value":"Hurricane
+        Maria"}]},{"@id":"http://id.loc.gov/vocabulary/iso639-2/eng","@type":["http://www.loc.gov/mads/rdf/v1#Language","//www.loc.gov/mads/rdf/v1#Authority","http://id.loc.gov/vocabulary/iso639-2/iso639-2_Language","http://id.loc.gov/ontologies/bibframe/Language"],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@value":"English"},{"@value":"anglais"},{"@value":"Englisch"}],"http://www.loc.gov/mads/rdf/v1#code":[{"@type":"http://www.w3.org/2001/XMLSchema#string","@value":"eng"}]},{"@id":"http://id.worldcat.org/fast/2002745","@type":["http://id.loc.gov/ontologies/bibframe/Event","http://www.w3.org/2004/02/skos/core#Concept"],"http://id.loc.gov/ontologies/bflc/marcKey":[{"@value":"147  $aHurricane
+        Maria$d(2017)"}],"http://www.loc.gov/mads/rdf/v1#authoritativeLabel":[{"@value":"Hurricane
+        Maria (2017)"}],"http://www.w3.org/2004/02/skos/core#prefLabel":[{"@value":"Hurricane
+        Maria (2017)"}]}]'
+  recorded_at: Wed, 23 Dec 2026 16:48:07 GMT
+recorded_with: VCR 6.4.1
